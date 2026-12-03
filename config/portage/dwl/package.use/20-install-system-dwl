@@ -46,3 +46,5 @@ www-client/librewolf dbus jumbo-build wayland
 gui-apps/mako icons
 net-wireless/bluez readline
 x11-themes/catppuccin-cursors mocha
+media-libs/fcft harfbuzz libutf8proc
+gui-terms/foot grapheme-clustering
