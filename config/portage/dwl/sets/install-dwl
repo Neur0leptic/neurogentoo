@@ -14,7 +14,7 @@ app-shells/zoxide
 app-shells/zsh
 dev-vcs/git
 gnome-base/dconf
-gui-apps/foot
+gui-terms/foot
 gui-apps/wf-recorder
 gui-apps/grim
 gui-apps/mako
