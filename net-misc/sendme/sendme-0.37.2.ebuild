@@ -17,7 +17,7 @@ CRATES="
 	anstyle-wincon@3.0.11
 	anstyle@1.0.14
 	anyhow@1.0.104
-	arc-swap@1.9.2
+	arc-swap@1.9.5
 	arrayvec@0.7.8
 	asn1-rs-derive@0.6.0
 	asn1-rs-impl@0.2.0
@@ -25,7 +25,6 @@ CRATES="
 	async_io_stream@0.3.3
 	atomic-polyfill@1.0.3
 	atomic-waker@1.1.2
-	attohttpc@0.30.1
 	autocfg@1.5.1
 	backon@1.6.0
 	bao-tree@0.16.1
@@ -39,26 +38,26 @@ CRATES="
 	blake3@1.8.7
 	block-buffer@0.12.1
 	block2@0.6.2
-	bumpalo@3.20.3
+	bumpalo@3.20.4
 	byteorder@1.5.0
-	bytes@1.12.1
-	cc@1.8.0
+	bytes@1.12.2
+	cc@1.11.2
 	cesu8@1.1.0
 	cfg-if@1.0.5
 	cfg_aliases@0.2.2
 	chacha20@0.10.2
 	chrono@0.4.45
 	cipher@0.4.4
-	clap@4.6.7
+	clap@4.6.8
 	clap_builder@4.6.7
-	clap_derive@4.6.7
-	clap_lex@1.1.1
+	clap_derive@4.6.8
+	clap_lex@1.1.2
 	cmov@0.5.4
 	cobs@0.3.0
 	colorchoice@1.0.5
 	combine@4.6.9
 	console@0.16.6
-	const-oid@0.10.2
+	const-oid@0.10.3
 	constant_time_eq@0.4.2
 	convert_case@0.10.0
 	cordyceps@0.3.5
@@ -72,14 +71,14 @@ CRATES="
 	crypto-common@0.1.7
 	crypto-common@0.2.2
 	ctr@0.9.2
-	ctutils@0.4.3
+	ctutils@0.4.8
 	curve25519-dalek-derive@0.1.1
 	curve25519-dalek@5.0.0
 	data-encoding-macro-internal@0.1.19
 	data-encoding-macro@0.1.21
 	data-encoding@2.11.1
 	der-parser@10.0.0
-	der@0.8.2
+	der@0.8.3
 	deranged@0.5.9
 	derive_more-impl@2.1.1
 	derive_more@2.1.1
@@ -95,17 +94,18 @@ CRATES="
 	embedded-io@0.4.0
 	embedded-io@0.6.1
 	encode_unicode@1.0.0
-	enum-assoc@1.4.1
+	enum-assoc@1.4.2
 	equivalent@1.0.3
-	errno@0.3.14
+	errno@0.3.15
 	fastbloom@0.17.0
 	fastrand@2.5.0
 	fiat-crypto@0.3.0
-	find-msvc-tools@0.1.14
+	find-msvc-tools@0.1.15
+	fixedbitset@0.5.9
 	fnv@1.0.7
 	foldhash@0.2.0
 	form_urlencoded@1.2.2
-	futures-buffered@0.2.13
+	futures-buffered@0.2.14
 	futures-channel@0.3.34
 	futures-core@0.3.34
 	futures-executor@0.3.34
@@ -119,7 +119,7 @@ CRATES="
 	genawaiter-macro@0.99.1
 	genawaiter-proc-macro@0.99.1
 	genawaiter@0.99.1
-	generator@0.8.11
+	generator@0.8.12
 	generic-array@0.14.7
 	getrandom@0.2.17
 	getrandom@0.4.3
@@ -143,82 +143,79 @@ CRATES="
 	hyper@1.12.0
 	iana-time-zone-haiku@0.1.2
 	iana-time-zone@0.1.65
-	icu_collections@2.3.0
-	icu_locale_core@2.3.0
-	icu_normalizer@2.3.0
-	icu_normalizer_data@2.3.0
-	icu_properties@2.3.0
-	icu_properties_data@2.3.0
-	icu_provider@2.3.1
+	icu_collections@2.4.0
+	icu_locale_core@2.4.0
+	icu_normalizer@2.4.0
+	icu_normalizer_data@2.4.0
+	icu_properties@2.4.0
+	icu_properties_data@2.4.0
+	icu_provider@2.4.0
 	identity-hash@0.1.0
 	idna@1.1.0
 	idna_adapter@1.2.2
-	igd-next@0.17.1
+	igd-next@0.18.0
 	indexmap@2.14.2
 	indicatif@0.18.6
 	inout@0.1.4
 	inplace-vec-builder@0.1.1
 	ipconfig@0.3.4
 	ipnet@2.12.2
-	iroh-base@1.3.0
+	iroh-base@1.6.0
 	iroh-blobs@0.103.1
-	iroh-dns@1.3.0
+	iroh-dns@1.6.0
 	iroh-io@0.6.2
 	iroh-metrics-derive@1.0.1
-	iroh-metrics@1.0.2
-	iroh-relay@1.3.0
+	iroh-metrics@1.0.3
+	iroh-relay@1.6.0
 	iroh-tickets@1.0.0
 	iroh-util@0.6.0
-	iroh@1.3.0
+	iroh@1.6.0
 	irpc-derive@0.17.0
 	irpc@0.17.0
 	is_terminal_polyfill@1.70.2
-	itoa@1.0.18
+	itoa@1.0.19
 	jni-macros@0.22.4
 	jni-sys-macros@0.4.1
 	jni-sys@0.3.1
 	jni-sys@0.4.1
 	jni@0.21.1
 	jni@0.22.4
-	js-sys@0.3.106
+	js-sys@0.3.107
 	lazy_static@1.5.1
-	libc@0.2.190
+	libc@0.2.191
 	libm@0.2.16
 	linux-raw-sys@0.12.1
 	litemap@0.8.3
 	litrs@1.0.1
 	lock_api@0.4.14
-	log@0.4.34
-	loom@0.7.2
+	log@0.4.35
+	loom@0.7.3
 	lru-slab@0.1.3
 	lru@0.18.5
+	lru@0.19.0
 	mac-addr@0.3.0
 	matchers@0.2.0
 	memchr@2.8.3
 	minimal-lexical@0.2.1
-	mio@1.2.4
-	n0-dns-resolver@0.1.0
-	n0-error-macros@1.0.1
-	n0-error@1.0.1
+	mio@1.2.5
+	n0-dns-resolver@0.1.1
+	n0-error-macros@1.0.3
+	n0-error@1.0.3
 	n0-future@0.3.2
-	n0-watcher@1.0.0
+	n0-watcher@1.0.1
 	ndk-context@0.1.1
 	nested_enum_utils@0.2.3
-	netdev@0.45.1
-	netdev@0.46.3
-	netlink-packet-core@0.8.2
+	netdev@0.48.1
 	netlink-packet-core@0.9.0
-	netlink-packet-route@0.31.0
 	netlink-packet-route@0.33.0
-	netlink-proto@0.12.2
-	netlink-sys@0.8.8
+	netlink-proto@0.13.0
 	netlink-sys@0.9.0
-	netwatch@0.19.3
-	nix@0.31.3
+	netwatch@0.20.3
+	nix@0.31.4
 	nom@7.1.3
-	noq-proto@1.3.0
-	noq-udp@1.3.0
-	noq@1.3.0
+	noq-proto@1.6.0
+	noq-udp@1.6.0
+	noq@1.6.0
 	nu-ansi-term@0.50.3
 	num-bigint@0.4.8
 	num-conv@0.2.2
@@ -228,10 +225,7 @@ CRATES="
 	num_enum@0.7.6
 	num_enum_derive@0.7.6
 	objc2-core-foundation@0.3.2
-	objc2-core-wlan@0.3.2
 	objc2-encode@4.1.0
-	objc2-foundation@0.3.2
-	objc2-security-foundation@0.3.2
 	objc2-security@0.3.2
 	objc2-system-configuration@0.3.2
 	objc2@0.6.5
@@ -239,13 +233,12 @@ CRATES="
 	once_cell@1.21.4
 	once_cell_polyfill@1.70.2
 	opaque-debug@0.3.1
-	openssl-probe@0.2.1
+	openssl-probe@0.2.2
 	os_pipe@1.2.3
 	papaya@0.2.5
 	parking@2.2.1
 	parking_lot@0.12.5
 	parking_lot_core@0.9.12
-	paste@1.0.15
 	pem-rfc7468@1.0.0
 	pem@4.0.0
 	percent-encoding@2.3.2
@@ -254,10 +247,10 @@ CRATES="
 	pin-project-lite@0.2.17
 	pin-project@1.1.13
 	pkcs8@0.11.0
-	plist@1.10.1
+	plist@1.10.4
 	polyval@0.6.2
 	portable-atomic@1.15.0
-	portmapper@0.19.3
+	portmapper@0.20.2
 	positioned-io@0.3.5
 	postcard-derive@0.2.2
 	postcard@1.1.3
@@ -271,34 +264,34 @@ CRATES="
 	quick-xml@0.42.0
 	quote@1.0.47
 	r-efi@6.0.0
-	rand@0.10.3
+	rand@0.10.4
 	rand_core@0.10.1
-	rand_pcg@0.10.2
+	rand_pcg@0.10.3
 	range-collections@0.4.6
 	rcgen@0.14.10
-	redb@4.4.0
+	redb@4.6.0
 	redox_syscall@0.5.18
 	ref-cast-impl@1.0.27
 	ref-cast@1.0.27
-	reflink-copy@0.1.30
-	regex-automata@0.4.18
-	regex-syntax@0.8.11
+	reflink-copy@0.1.33
+	regex-automata@0.4.19
+	regex-syntax@0.8.12
 	reqwest@0.13.5
 	ring@0.17.14
 	rustc-hash@2.1.3
 	rustc_version@0.4.1
 	rusticata-macros@4.1.0
-	rustix@1.1.5
+	rustix@1.1.6
 	rustls-native-certs@0.8.5
-	rustls-pki-types@1.15.1
+	rustls-pki-types@1.16.0
 	rustls-platform-verifier-android@0.2.0
 	rustls-platform-verifier@0.7.1
-	rustls-webpki@0.103.16
+	rustls-webpki@0.103.17
 	rustls@0.23.46
 	rustversion@1.0.23
 	ryu@1.0.23
 	same-file@1.0.6
-	schannel@0.1.29
+	schannel@0.1.30
 	scoped-tls@1.0.1
 	scopeguard@1.2.0
 	security-framework-sys@2.17.0
@@ -323,16 +316,16 @@ CRATES="
 	signal-hook-mio@0.2.5
 	signal-hook-registry@1.4.8
 	signal-hook@0.3.18
-	signal-hook@0.4.5
+	signal-hook@0.4.6
 	signature@3.0.0
 	simd_cesu8@1.2.0
 	simdutf8@0.1.5
-	simple-dns@0.12.0
+	simple-dns@0.13.1
 	siphasher@1.0.4
 	slab@0.4.12
-	smallvec@1.16.3
+	slotmap@1.1.1
+	smallvec@1.16.6
 	socket2@0.6.5
-	sorted-index-buffer@0.2.1
 	spez@0.1.2
 	spin@0.10.1
 	spin@0.9.9
@@ -345,7 +338,7 @@ CRATES="
 	syn-mid@0.5.4
 	syn@1.0.109
 	syn@2.0.119
-	syn@3.0.9
+	syn@3.0.10
 	sync_wrapper@1.0.2
 	synstructure@0.13.2
 	synstructure@0.14.0
@@ -360,16 +353,16 @@ CRATES="
 	time-core@0.1.9
 	time-macros@0.2.32
 	time@0.3.55
-	tinystr@0.8.4
+	tinystr@0.8.5
 	tinyvec@1.13.3
 	tokio-macros@2.7.2
 	tokio-rustls@0.26.6
 	tokio-stream@0.1.19
 	tokio-util@0.7.20
 	tokio-websockets@0.13.3
-	tokio@1.53.3
-	toml_datetime@1.1.2+spec-1.1.0
-	toml_edit@0.25.17+spec-1.1.0
+	tokio@1.54.1
+	toml_datetime@1.1.3+spec-1.1.0
+	toml_edit@0.25.19+spec-1.1.0
 	toml_parser@1.1.5+spec-1.1.0
 	tower-http@0.6.11
 	tower-layer@0.3.3
@@ -384,43 +377,50 @@ CRATES="
 	typenum@1.20.1
 	unicode-ident@1.0.27
 	unicode-segmentation@1.13.3
-	unicode-width@0.2.2
+	unicode-width@0.2.3
 	unicode-xid@0.2.6
 	unit-prefix@0.5.2
 	universal-hash@0.5.1
 	untrusted@0.9.0
 	url@2.5.8
-	utf8_iter@1.0.4
+	utf8_iter@1.1.0
 	utf8parse@0.2.2
+	utf_types@1.0.0
 	valuable@0.1.1
 	version_check@0.9.5
 	walkdir@2.5.0
 	want@0.3.2
 	wasi@0.11.1+wasi-snapshot-preview1
-	wasm-bindgen-futures@0.4.79
-	wasm-bindgen-macro-support@0.2.129
-	wasm-bindgen-macro@0.2.129
-	wasm-bindgen-shared@0.2.129
-	wasm-bindgen@0.2.129
+	wasm-bindgen-futures@0.4.80
+	wasm-bindgen-macro-support@0.2.130
+	wasm-bindgen-macro@0.2.130
+	wasm-bindgen-shared@0.2.130
+	wasm-bindgen@0.2.130
 	wasm-streams@0.5.0
-	web-sys@0.3.106
+	web-sys@0.3.107
 	web-time@1.1.0
-	webpki-root-certs@1.0.10
-	webpki-roots@1.0.10
+	webpki-root-certs@1.0.12
+	webpki-roots@1.0.12
 	widestring@1.2.1
 	winapi-i686-pc-windows-gnu@0.4.0
 	winapi-util@0.1.11
 	winapi-x86_64-pc-windows-gnu@0.4.0
 	winapi@0.3.9
 	windows-collections@0.3.2
+	windows-core@0.100.0
 	windows-core@0.62.2
 	windows-future@0.3.2
+	windows-implement@0.100.0
 	windows-implement@0.60.2
+	windows-interface@0.100.0
 	windows-interface@0.59.3
+	windows-link@0.100.0
 	windows-link@0.2.1
 	windows-numerics@0.3.1
 	windows-registry@0.6.1
+	windows-result@0.100.0
 	windows-result@0.4.1
+	windows-strings@0.100.0
 	windows-strings@0.5.1
 	windows-sys@0.45.0
 	windows-sys@0.52.0
@@ -444,7 +444,7 @@ CRATES="
 	windows_x86_64_gnullvm@0.52.6
 	windows_x86_64_msvc@0.42.2
 	windows_x86_64_msvc@0.52.6
-	winnow@1.0.4
+	winnow@1.0.5
 	wmi@0.18.4
 	writeable@0.6.4
 	ws_stream_wasm@0.7.5
@@ -453,16 +453,16 @@ CRATES="
 	xmltree@0.10.3
 	yasna@0.6.0
 	yoke-derive@0.8.4
-	yoke@0.8.3
+	yoke@0.8.4
 	zerocopy-derive@0.8.63
 	zerocopy@0.8.63
 	zerofrom-derive@0.1.8
 	zerofrom@0.1.8
-	zeroize@1.9.1
+	zeroize@1.9.2
 	zeroize_derive@1.5.0
 	zerotrie@0.2.5
-	zerovec-derive@0.11.6
-	zerovec@0.11.8
+	zerovec-derive@0.11.7
+	zerovec@0.11.9
 	zmij@1.0.23
 "
 # END GENERATED DEPENDENCIES
@@ -476,7 +476,7 @@ SRC_URI="${SOURCE_URI} ${CARGO_CRATE_URIS}"
 LICENSE="|| ( Apache-2.0 MIT )"
 # Dependent crate licenses
 LICENSE+="
-	Apache-2.0 BSD-2 BSD CDLA-Permissive-2.0 ISC MIT MPL-2.0 Unicode-3.0
+	Apache-2.0 BSD-2 BSD CDLA-Permissive-2.0 ISC MIT Unicode-3.0
 	Unlicense ZLIB
 "
 SLOT="0"
