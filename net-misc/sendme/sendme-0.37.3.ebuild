@@ -6,9 +6,9 @@ EAPI=8
 RUST_MIN_VER="1.91.0"
 # BEGIN GENERATED DEPENDENCIES
 CRATES="
-	aead@0.5.2
-	aes-gcm@0.10.3
-	aes@0.8.4
+	aead@0.6.1
+	aes-gcm@0.11.1
+	aes@0.9.4
 	aho-corasick@1.1.5
 	android_system_properties@0.1.6
 	anstream@1.0.0
@@ -47,7 +47,7 @@ CRATES="
 	cfg_aliases@0.2.2
 	chacha20@0.10.2
 	chrono@0.4.45
-	cipher@0.4.4
+	cipher@0.5.2
 	clap@4.6.8
 	clap_builder@4.6.7
 	clap_derive@4.6.8
@@ -63,17 +63,16 @@ CRATES="
 	cordyceps@0.3.5
 	core-foundation-sys@0.8.7
 	core-foundation@0.10.1
-	cpufeatures@0.2.17
+	cpubits@0.1.1
 	cpufeatures@0.3.1
 	critical-section@1.2.0
 	crossterm@0.29.0
 	crossterm_winapi@0.9.1
-	crypto-common@0.1.7
 	crypto-common@0.2.2
-	ctr@0.9.2
+	ctr@0.10.1
 	ctutils@0.4.8
 	curve25519-dalek-derive@0.1.1
-	curve25519-dalek@5.0.0
+	curve25519-dalek@5.1.0
 	data-encoding-macro-internal@0.1.19
 	data-encoding-macro@0.1.21
 	data-encoding@2.11.1
@@ -104,7 +103,7 @@ CRATES="
 	fixedbitset@0.5.9
 	fnv@1.0.7
 	foldhash@0.2.0
-	form_urlencoded@1.2.2
+	form_urlencoded@1.2.3
 	futures-buffered@0.2.14
 	futures-channel@0.3.34
 	futures-core@0.3.34
@@ -120,10 +119,9 @@ CRATES="
 	genawaiter-proc-macro@0.99.1
 	genawaiter@0.99.1
 	generator@0.8.12
-	generic-array@0.14.7
 	getrandom@0.2.17
 	getrandom@0.4.3
-	ghash@0.5.1
+	ghash@0.6.0
 	gloo-timers@0.3.0
 	h2@0.4.20
 	hash32@0.2.1
@@ -156,20 +154,20 @@ CRATES="
 	igd-next@0.18.0
 	indexmap@2.14.2
 	indicatif@0.18.6
-	inout@0.1.4
+	inout@0.2.6
 	inplace-vec-builder@0.1.1
 	ipconfig@0.3.4
 	ipnet@2.12.2
-	iroh-base@1.6.0
+	iroh-base@1.7.0
 	iroh-blobs@0.103.1
-	iroh-dns@1.6.0
+	iroh-dns@1.7.0
 	iroh-io@0.6.2
 	iroh-metrics-derive@1.0.1
 	iroh-metrics@1.0.3
-	iroh-relay@1.6.0
+	iroh-relay@1.7.0
 	iroh-tickets@1.0.0
 	iroh-util@0.6.0
-	iroh@1.6.0
+	iroh@1.7.0
 	irpc-derive@0.17.0
 	irpc@0.17.0
 	is_terminal_polyfill@1.70.2
@@ -181,6 +179,8 @@ CRATES="
 	jni@0.21.1
 	jni@0.22.4
 	js-sys@0.3.107
+	keccak@0.2.2
+	kem@0.3.0
 	lazy_static@1.5.1
 	libc@0.2.191
 	libm@0.2.16
@@ -198,6 +198,8 @@ CRATES="
 	memchr@2.8.3
 	minimal-lexical@0.2.1
 	mio@1.2.5
+	ml-kem@0.3.7
+	module-lattice@0.2.6
 	n0-dns-resolver@0.1.1
 	n0-error-macros@1.0.3
 	n0-error@1.0.3
@@ -213,9 +215,9 @@ CRATES="
 	netwatch@0.20.3
 	nix@0.31.4
 	nom@7.1.3
-	noq-proto@1.6.0
-	noq-udp@1.6.0
-	noq@1.6.0
+	noq-proto@1.7.0
+	noq-udp@1.7.0
+	noq@1.7.0
 	nu-ansi-term@0.50.3
 	num-bigint@0.4.8
 	num-conv@0.2.2
@@ -232,7 +234,6 @@ CRATES="
 	oid-registry@0.8.1
 	once_cell@1.21.4
 	once_cell_polyfill@1.70.2
-	opaque-debug@0.3.1
 	openssl-probe@0.2.2
 	os_pipe@1.2.3
 	papaya@0.2.5
@@ -244,11 +245,11 @@ CRATES="
 	percent-encoding@2.3.2
 	pharos@0.5.3
 	pin-project-internal@1.1.13
-	pin-project-lite@0.2.17
+	pin-project-lite@0.2.19
 	pin-project@1.1.13
 	pkcs8@0.11.0
 	plist@1.10.4
-	polyval@0.6.2
+	polyval@0.7.3
 	portable-atomic@1.15.0
 	portmapper@0.20.2
 	positioned-io@0.3.5
@@ -300,14 +301,16 @@ CRATES="
 	self_cell@1.3.0
 	semver@1.0.28
 	send_wrapper@0.6.0
-	serde@1.0.229
+	serde@1.0.230
 	serde_bytes@0.11.19
-	serde_core@1.0.229
-	serde_derive@1.0.229
-	serde_json@1.0.154
+	serde_core@1.0.230
+	serde_derive@1.0.230
+	serde_json@1.0.157
 	serdect@0.4.3
 	sha1_smol@1.0.1
 	sha2@0.11.1
+	sha3@0.12.0
+	shake@0.1.0
 	sharded-slab@0.1.7
 	shared_child@1.1.2
 	shared_thread@0.2.1
@@ -330,6 +333,7 @@ CRATES="
 	spin@0.10.1
 	spin@0.9.9
 	spki@0.8.1
+	sponge-cursor@0.1.0
 	stable_deref_trait@1.2.1
 	strsim@0.11.1
 	strum@0.28.0
@@ -380,9 +384,9 @@ CRATES="
 	unicode-width@0.2.3
 	unicode-xid@0.2.6
 	unit-prefix@0.5.2
-	universal-hash@0.5.1
+	universal-hash@0.6.1
 	untrusted@0.9.0
-	url@2.5.8
+	url@2.5.9
 	utf8_iter@1.1.0
 	utf8parse@0.2.2
 	utf_types@1.0.0
