@@ -1,0 +1,25 @@
+# Server base: the minimal set without the desktop's sound, seat and WiFi services,
+# plus disk health and drive settings tools.
+app-admin/doas
+app-alternatives/ninja[samurai,-reference]
+app-crypt/gnupg
+app-editors/neovim
+app-eselect/eselect-repository
+app-portage/cpuid2cpuflags
+app-shells/dash
+app-shells/zsh
+dev-build/cmake
+dev-lang/rust
+dev-vcs/git
+net-misc/curl
+net-misc/openssh
+sys-apps/busybox[savedconfig,static]
+sys-apps/hdparm
+sys-apps/iproute2
+sys-apps/pciutils
+sys-apps/smartmontools
+sys-apps/util-linux
+sys-boot/efibootmgr
+sys-fs/dosfstools
+sys-fs/f2fs-tools
+sys-process/dcron
