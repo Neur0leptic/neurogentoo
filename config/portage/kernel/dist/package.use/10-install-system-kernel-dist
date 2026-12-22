@@ -1,5 +1,8 @@
 sys-kernel/gentoo-kernel-bin initramfs
 sys-kernel/installkernel dracut efistub
+sys-apps/openrc sysv-utils
+sys-apps/systemd-utils kmod
+sys-apps/coreutils xattr
 sys-apps/kmod lzma
-sys-kernel/linux-firmware dist-kernel
-sys-firmware/intel-microcode dist-kernel
+sys-kernel/linux-firmware dist-kernel initramfs
+sys-firmware/intel-microcode dist-kernel initramfs

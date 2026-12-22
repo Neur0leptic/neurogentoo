@@ -16,6 +16,7 @@ net-misc/openssh
 sys-apps/busybox[savedconfig,static]
 sys-apps/hdparm
 sys-apps/iproute2
+sys-apps/net-tools[-hostname]
 sys-apps/pciutils
 sys-apps/smartmontools
 sys-apps/util-linux

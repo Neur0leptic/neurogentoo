@@ -2,3 +2,8 @@
 # to the ESP, and uefi-mkconfig adds the UEFI boot entries (EFI stub).
 sys-kernel/gentoo-kernel-bin[initramfs]
 sys-kernel/installkernel[dracut,efistub]
+# dracut needs /sbin/init. OpenRC provides it with sysv-utils; sysvinit would start its
+# own console logins from inittab next to OpenRC's.
+sys-apps/openrc[sysv-utils]
+# Without kmod, udev loads no kernel modules, for example the network driver.
+sys-apps/systemd-utils[kmod]

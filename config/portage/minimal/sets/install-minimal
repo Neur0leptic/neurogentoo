@@ -17,6 +17,7 @@ net-misc/openssh
 net-wireless/iwd[client]
 sys-apps/busybox[savedconfig,static]
 sys-apps/iproute2
+sys-apps/net-tools[-hostname]
 sys-apps/pciutils
 sys-apps/util-linux
 sys-auth/seatd[builtin,server]

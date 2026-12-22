@@ -57,8 +57,13 @@ def main():
             raise ValueError('invalid compiler pass receipt')
         # Later compiler passes or manual rebuilds can supersede earlier passes.
         for atom, stamp in receipt['packages'].items():
-            # depclean can remove a superseded compiler slot after the final pass.
-            current = snapshot(db, [atom if db.match(atom) else atom.split(':')[0]])
+            # depclean can remove a superseded compiler slot after the final pass, or a
+            # package that only built others (rust-bin bootstraps Rust): a package that is
+            # gone holds no older build.
+            name = atom.split(':')[0]
+            if not db.match(name):
+                continue
+            current = snapshot(db, [atom if db.match(atom) else name])
             if max(current.values(), default=0) < stamp:
                 raise ValueError(f'build output predates the recorded pass: {atom}')
 

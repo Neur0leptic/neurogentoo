@@ -70,3 +70,4 @@ net-wireless/iwd client
 dev-cpp/eigen sparsehash
 net-vpn/wireguard-tools wg-quick
 sys-apps/coreutils hostname
+sys-apps/net-tools -hostname
