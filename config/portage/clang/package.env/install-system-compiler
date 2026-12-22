@@ -101,3 +101,4 @@ dev-libs/protobuf clang_safe
 app-arch/ouch rust_default_libs
 media-sound/mpg123-base no_polly
 sys-boot/gnu-efi no_polly
+net-vpn/tailscale no_polly
