@@ -1,0 +1,4 @@
+# Ping every second instead of every 30 s; the timeout stays at the default 60 s. While Linux
+# writes an EFI variable, some firmware cuts an Intel watchdog's timeout to about 10 s and
+# leaves it there, and the computer then restarts before the next ping.
+WATCHDOG_OPTS="-t 1 /dev/watchdog"

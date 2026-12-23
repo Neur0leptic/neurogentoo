@@ -4,5 +4,6 @@ agetty.tty3 default
 agetty.tty4 default
 agetty.tty5 default
 agetty.tty6 default
+busybox-watchdog default
 dcron default
 sshd default
